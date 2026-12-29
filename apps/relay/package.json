@@ -14,15 +14,15 @@
 		"@superset/shared": "workspace:*",
 		"@superset/trpc": "workspace:*",
 		"@trpc/client": "11.16.0",
-		"hono": "4.13.7",
-		"lru-cache": "11.2.7",
+		"hono": "4.13.28",
+		"lru-cache": "11.6.8",
 		"partyserver": "0.5.9",
-		"superjson": "2.2.6"
+		"superjson": "2.2.7"
 	},
 	"devDependencies": {
 		"@cloudflare/workers-types": "5.20260801.1",
 		"@superset/typescript": "workspace:*",
 		"typescript": "7.0.2",
-		"wrangler": "4.118.0"
+		"wrangler": "4.177.0"
 	}
 }
