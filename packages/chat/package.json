@@ -31,10 +31,10 @@
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
-		"@happy-dom/global-registrator": "20.0.2",
+		"@happy-dom/global-registrator": "20.14.6",
 		"@superset/typescript": "workspace:*",
-		"@testing-library/dom": "10.4.1",
-		"@testing-library/react": "16.3.0",
+		"@testing-library/dom": "10.4.2",
+		"@testing-library/react": "16.3.3",
 		"@types/bun": "1.4.3",
 		"@types/node": "24.12.0",
 		"@types/react": "19.2.14",
