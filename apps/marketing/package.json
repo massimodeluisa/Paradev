@@ -57,9 +57,9 @@
 		"shiki": "3.23.0",
 		"simplex-noise": "4.0.3",
 		"stripe-gradient": "1.0.1",
-		"superjson": "2.2.6",
+		"superjson": "2.2.7",
 		"three": "0.181.2",
-		"zod": "4.6.5"
+		"zod": "4.6.7"
 	},
 	"devDependencies": {
 		"@lingui/swc-plugin": "6.6.0",

@@ -30,8 +30,8 @@
 		"ink": "7.0.1",
 		"mime-types": "3.0.2",
 		"react": "19.2.3",
-		"superjson": "2.2.6",
-		"zod": "4.6.5"
+		"superjson": "2.2.7",
+		"zod": "4.6.7"
 	},
 	"devDependencies": {
 		"@superset/typescript": "workspace:*",

@@ -58,7 +58,7 @@
         "rrule": "2.8.1",
         "stripe": "20.4.1",
         "svix": "2.8.0",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@lingui/swc-plugin": "6.6.0",
@@ -276,7 +276,7 @@
         "simple-git": "4.0.2",
         "streamdown": "2.5.0",
         "strip-ansi": "7.2.0",
-        "superjson": "2.2.6",
+        "superjson": "2.2.7",
         "tailwind-merge": "3.5.0",
         "tippy.js": "6.3.7",
         "tiptap-markdown": "0.9.0",
@@ -286,9 +286,9 @@
         "unified": "11.0.5",
         "use-resize-observer": "9.1.0",
         "utf-8-validate": "6.0.6",
-        "uuid": "14.0.0",
+        "uuid": "14.0.3",
         "ws": "8.21.3",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
         "zustand": "5.0.12",
       },
       "devDependencies": {
@@ -359,7 +359,7 @@
         "react": "19.2.3",
         "react-dom": "19.2.3",
         "tailwind-merge": "3.5.0",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@lingui/swc-plugin": "6.6.0",
@@ -381,7 +381,7 @@
       "dependencies": {
         "@superset/shared": "workspace:*",
         "jose": "6.2.2",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@cloudflare/workers-types": "5.20260801.1",
@@ -437,9 +437,9 @@
         "shiki": "3.23.0",
         "simplex-noise": "4.0.3",
         "stripe-gradient": "1.0.1",
-        "superjson": "2.2.6",
+        "superjson": "2.2.7",
         "three": "0.181.2",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@lingui/swc-plugin": "6.6.0",
@@ -578,13 +578,13 @@
         "remend": "1.3.0",
         "rive-react-native": "9.8.5",
         "semver": "7.8.6",
-        "superjson": "2.2.6",
+        "superjson": "2.2.7",
         "tailwind-merge": "3.5.0",
         "tailwindcss": "4.2.2",
         "tailwindcss-animate": "1.0.7",
         "tokenlens": "1.3.1",
         "uniwind": "1.8.0",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
         "zustand": "5.0.12",
       },
       "devDependencies": {
@@ -637,7 +637,7 @@
         "hono": "4.13.7",
         "lru-cache": "11.2.7",
         "partyserver": "0.5.9",
-        "superjson": "2.2.6",
+        "superjson": "2.2.7",
       },
       "devDependencies": {
         "@cloudflare/workers-types": "5.20260801.1",
@@ -657,7 +657,7 @@
         "@sentry/cloudflare": "10.68.0",
         "@superset/shared": "workspace:*",
         "hono": "4.13.7",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@cloudflare/workers-types": "5.20260801.1",
@@ -705,8 +705,8 @@
         "react-icons": "5.6.0",
         "require-in-the-middle": "8.0.1",
         "server-only": "0.0.1",
-        "superjson": "2.2.6",
-        "zod": "4.6.5",
+        "superjson": "2.2.7",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@lingui/swc-plugin": "6.6.0",
@@ -757,7 +757,7 @@
         "posthog-node": "5.28.8",
         "resend": "6.18.0",
         "stripe": "20.4.1",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -771,7 +771,7 @@
       "dependencies": {
         "@superset/shared": "workspace:*",
         "marked": "17.0.6",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@happy-dom/global-registrator": "20.0.2",
@@ -801,7 +801,7 @@
         "@trpc/server": "11.16.0",
         "better-sqlite3": "12.11.1",
         "drizzle-orm": "0.45.2",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -871,8 +871,8 @@
         "ink": "7.0.1",
         "mime-types": "3.0.2",
         "react": "19.2.3",
-        "superjson": "2.2.6",
-        "zod": "4.6.5",
+        "superjson": "2.2.7",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -927,7 +927,7 @@
         "@t3-oss/env-core": "0.13.11",
         "dotenv": "17.3.1",
         "drizzle-orm": "0.45.2",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -952,7 +952,7 @@
         "react-dom": "19.2.3",
         "resend": "6.18.0",
         "tailwindcss": "4.2.2",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@react-email/preview-server": "5.0.7",
@@ -969,7 +969,7 @@
       "name": "@superset/host-client",
       "version": "0.0.1",
       "dependencies": {
-        "superjson": "2.2.6",
+        "superjson": "2.2.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -1012,9 +1012,9 @@
         "pi-acp": "0.0.34",
         "semver": "7.8.6",
         "simple-git": "4.0.2",
-        "superjson": "2.2.6",
+        "superjson": "2.2.7",
         "tree-kill": "1.2.2",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/host-client": "workspace:*",
@@ -1063,8 +1063,8 @@
       "dependencies": {
         "@superset/shared": "workspace:*",
         "drizzle-orm": "0.45.2",
-        "uuid": "14.0.0",
-        "zod": "4.6.5",
+        "uuid": "14.0.3",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -1093,8 +1093,8 @@
         "@superset/trpc": "workspace:*",
         "better-auth": "1.6.22",
         "drizzle-orm": "0.45.2",
-        "superjson": "2.2.6",
-        "zod": "4.6.5",
+        "superjson": "2.2.7",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -1164,7 +1164,7 @@
         "@vercel/sandbox": "3.2.2",
         "aws4fetch": "1.0.20",
         "drizzle-orm": "0.45.2",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -1195,7 +1195,7 @@
         "rrule": "2.8.1",
         "semver": "7.8.6",
         "smol-toml": "1.9.1",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -1245,8 +1245,8 @@
         "google-auth-library": "10.5.0",
         "posthog-node": "5.28.8",
         "resend": "6.18.0",
-        "superjson": "2.2.6",
-        "zod": "4.6.5",
+        "superjson": "2.2.7",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@microsoft/microsoft-graph-types": "2.43.1",
@@ -1314,7 +1314,7 @@
         "react-resizable-panels": "3.0.6",
         "recharts": "2.15.4",
         "shiki": "3.23.0",
-        "sonner": "2.0.7",
+        "sonner": "2.0.8",
         "streamdown": "2.5.0",
         "stripe-gradient": "1.0.1",
         "tailwind-merge": "3.5.0",
@@ -1323,7 +1323,7 @@
         "uqr": "0.1.2",
         "use-stick-to-bottom": "1.1.3",
         "vaul": "1.1.2",
-        "zod": "4.6.5",
+        "zod": "4.6.7",
       },
       "devDependencies": {
         "@lingui/babel-plugin-lingui-macro": "6.8.0",
@@ -1359,7 +1359,7 @@
         "@trpc/client": "11.16.0",
         "@trpc/react-query": "11.16.0",
         "partysocket": "1.3.0",
-        "superjson": "2.2.6",
+        "superjson": "2.2.7",
       },
       "devDependencies": {
         "@superset/typescript": "workspace:*",
@@ -6186,7 +6186,7 @@
 
     "socket.io-parser": ["socket.io-parser@4.2.7", "", { "dependencies": { "@socket.io/component-emitter": "~3.1.0", "debug": "~4.4.1" } }, "sha512-IH/iSeO9T6gz1KkFleGDWkG9N3dl4jXVYUtMhIqH10Md0ttMer8nUNWiP1DKuNrybD2xBrixLJdCC9J6ECoYkg=="],
 
-    "sonner": ["sonner@2.0.7", "", { "peerDependencies": { "react": "^18.0.0 || ^19.0.0 || ^19.0.0-rc", "react-dom": "^18.0.0 || ^19.0.0 || ^19.0.0-rc" } }, "sha512-W6ZN4p58k8aDKA4XPcx2hpIQXBRAgyiWVkYhT7CvK6D3iAu7xjvVyhQHg2/iaKJZ1XVJ4r7XuwGL+WGEK37i9w=="],
+    "sonner": ["sonner@2.0.8", "", { "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0 || ^19.0.0-rc", "react-dom": "^18.0.0 || ^19.0.0 || ^19.0.0-rc" }, "optionalPeers": ["@types/react"] }, "sha512-UM/ByIoFra8yzV75n1o0Puu0bw5U/9UNnDacrJNspekBewIfsQ3D6ez1nvlWpt7aTsO6rujQtifBpycwIivqlg=="],
 
     "sorted-btree": ["sorted-btree@1.8.1", "", {}, "sha512-395+XIP+wqNn3USkFSrNz7G3Ss/MXlZEqesxvzCRFwL14h6e8LukDHdLBePn5pwbm5OQ9vGu8mDyz2lLDIqamQ=="],
 
@@ -6288,7 +6288,7 @@
 
     "sumchecker": ["sumchecker@3.0.1", "", { "dependencies": { "debug": "^4.1.0" } }, "sha512-MvjXzkz/BOfyVDkG0oFOtBxHX2u3gKbMHIF/dXblZsgD3BWOFLmHovIpZY7BykJdAjcqRCBi1WYBNdEC9yI7vg=="],
 
-    "superjson": ["superjson@2.2.6", "", { "dependencies": { "copy-anything": "^4" } }, "sha512-H+ue8Zo4vJmV2nRjpx86P35lzwDT3nItnIsocgumgr0hHMQ+ZGq5vrERg9kJBo5AWGmxZDhzDo+WVIJqkB0cGA=="],
+    "superjson": ["superjson@2.2.7", "", { "dependencies": { "copy-anything": "^4" } }, "sha512-QK/H+tosbovdRvIuGqcWn8g3IxPZY7B8ZPowCAmWsV8bPvCk+bGMlZt90C4AxZjnzMO2WBRDacr1+0i1AOy/5g=="],
 
     "supertap": ["supertap@3.0.1", "", { "dependencies": { "indent-string": "^5.0.0", "js-yaml": "^3.14.1", "serialize-error": "^7.0.1", "strip-ansi": "^7.0.1" } }, "sha512-u1ZpIBCawJnO+0QePsEiOknOfCRq0yERxiAchT0i4li0WHNUJbf0evXXSXOcCAR4M8iMDoajXYmstm/qO81Isw=="],
 
@@ -6522,7 +6522,7 @@
 
     "utils-merge": ["utils-merge@1.0.1", "", {}, "sha512-pMZTvIkT1d+TFGvDOqodOclx0QWkkgi6Tdoa8gC8ffGAAqz9pzPTZWAybbsHHoED/ztMtkv/VoYTYyShUn81hA=="],
 
-    "uuid": ["uuid@14.0.0", "", { "bin": { "uuid": "dist-node/bin/uuid" } }, "sha512-Qo+uWgilfSmAhXCMav1uYFynlQO7fMFiMVZsQqZRMIXp0O7rR7qjkj+cPvBHLgBqi960QCoo/PH2/6ZtVqKvrg=="],
+    "uuid": ["uuid@14.0.3", "", { "bin": { "uuid": "dist-node/bin/uuid" } }, "sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw=="],
 
     "valibot": ["valibot@1.5.0", "", { "peerDependencies": { "typescript": ">=5" }, "optionalPeers": ["typescript"] }, "sha512-nil6AkP2TChWL43Z5uJ6GTxX01CUA+g8LWUM+N/rB9NBbkUMaUsi9PUNzlUPgoKASgmx9f7eGOYpJ04/fSa6FQ=="],
 
@@ -6658,7 +6658,7 @@
 
     "yuku-ast": ["yuku-ast@0.6.11", "", { "dependencies": { "@yuku-toolchain/types": "0.6.8" } }, "sha512-ZfXkFYVsDewS45+kv3WiA/qNB73CRfxFDEQwfnRMUAR4AD5zRI7PRqxmI2U3Jz/oG41GneTVW6mxDOQal0lgeA=="],
 
-    "zod": ["zod@4.6.5", "", {}, "sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q=="],
+    "zod": ["zod@4.6.7", "", {}, "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg=="],
 
     "zod-to-json-schema": ["zod-to-json-schema@3.25.2", "", { "peerDependencies": { "zod": "^3.25.28 || ^4" } }, "sha512-O/PgfnpT1xKSDeQYSCfRI5Gy3hPf91mKVDuYLUHZJMiDFptvP41MSnWofm8dnCm0256ZNfZIM7DSzuSMAFnjHA=="],
 
@@ -6669,6 +6669,8 @@
     "zx": ["zx@8.8.5", "", { "bin": { "zx": "build/cli.js" } }, "sha512-SNgDF5L0gfN7FwVOdEFguY3orU5AkfFZm9B5YSHog/UDHv+lvmd82ZAsOenOkQixigwH2+yyH198AwNdKhj+RA=="],
 
     "@agentclientprotocol/claude-agent-acp/diff": ["diff@9.0.0", "", {}, "sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw=="],
+
+    "@agentclientprotocol/claude-agent-acp/zod": ["zod@4.6.5", "", {}, "sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q=="],
 
     "@agentclientprotocol/codex-acp/diff": ["diff@9.0.0", "", {}, "sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw=="],
 

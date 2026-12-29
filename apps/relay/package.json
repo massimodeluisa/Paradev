@@ -17,7 +17,7 @@
 		"hono": "4.13.7",
 		"lru-cache": "11.2.7",
 		"partyserver": "0.5.9",
-		"superjson": "2.2.6"
+		"superjson": "2.2.7"
 	},
 	"devDependencies": {
 		"@cloudflare/workers-types": "5.20260801.1",

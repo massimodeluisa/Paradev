@@ -134,13 +134,13 @@
 		"remend": "1.3.0",
 		"rive-react-native": "9.8.5",
 		"semver": "7.8.6",
-		"superjson": "2.2.6",
+		"superjson": "2.2.7",
 		"tailwind-merge": "3.5.0",
 		"tailwindcss": "4.2.2",
 		"tailwindcss-animate": "1.0.7",
 		"tokenlens": "1.3.1",
 		"uniwind": "1.8.0",
-		"zod": "4.6.5",
+		"zod": "4.6.7",
 		"zustand": "5.0.12"
 	},
 	"devDependencies": {
